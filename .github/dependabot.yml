@@ -10,13 +10,13 @@ updates:
     directory: /with-plugin
     registries: [owned-private]
     cooldown:
-      exclude: ["owned:*"]
+      exclude: ["owned:lib", "owned:marker"]
     schedule:
       interval: daily
   - package-ecosystem: gradle
     directory: /without-plugin
     registries: [owned-private]
     cooldown:
-      exclude: ["owned:*"]
+      exclude: ["owned:lib", "owned:marker"]
     schedule:
       interval: daily
