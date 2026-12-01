@@ -2,5 +2,5 @@ buildscript { repositories { maven { url = uri('https://test.kaiksi.com:18510/gh
 apply plugin: owned.MarkerPlugin
 apply plugin: 'java'
 repositories { maven { url = uri('https://test.kaiksi.com:18510/ghgradle-20261201/public') } }
-dependencies { implementation 'owned:lib:1.0' }
+dependencies { implementation 'owned:lib:1.2' }
 dependencyLocking { lockAllConfigurations() }
