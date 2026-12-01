@@ -11,6 +11,8 @@ updates:
     registries: [owned-private]
     cooldown:
       exclude: ["owned:lib", "owned:marker"]
+    ignore:
+      - dependency-name: "owned:lib"
     schedule:
       interval: daily
   - package-ecosystem: gradle
